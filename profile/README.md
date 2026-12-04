@@ -15,3 +15,9 @@ German trick-taking card game. Free, fair, no ads.
 - Google Play TODO
 - Huawei App Gallery TODO
 - Rustore TODO
+
+## Legal
+- [Privacy Policy](https://afarber.de/skat/privacy)
+- [Terms of Service](https://afarber.de/skat/tos)
+- [Support](https://afarber.de/skat/support)
+  
