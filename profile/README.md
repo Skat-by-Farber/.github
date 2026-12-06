@@ -1,4 +1,4 @@
-# Skat by Farber
+# German Skat by Farber
 
 German trick-taking card game. Free, fair, no ads.
 
